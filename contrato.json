@@ -1,0 +1,29 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-infra",
+  "titulo": "Infraestrutura",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Deploy, configuração, pipelines de CI e infraestrutura.",
+  "onda": 6,
+  "prioridade": "P2",
+  "rotas": [],
+  "eventos": {
+    "emite": [],
+    "consome": []
+  },
+  "dependencias": [],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 12
+  }
+}
