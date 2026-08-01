@@ -1,0 +1,19 @@
+{
+  "name": "baluarte-infra",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Domínio do Projeto Nexus Baluarte — Build, deploy, CI e empacotamento mobile.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "verificar": "node scripts/verificar-contrato.mjs"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
